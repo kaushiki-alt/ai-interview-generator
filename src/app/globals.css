@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  /* Page */
+
+  --background: #F8FAFC;      
+  --foreground: #0F172A;      
+
+  /* Cards */
+
+  --card-bg: #FFFFFF;
+
+  /* Main */
+
+  --primary: #000000;
+  --secondary: #475569;
+
+  /* Text */
+
+  --text-primary: #0F172A;   
+  --text-secondary: #64748B; 
+  --text-muted: #94A3B8;
+
+  /* Borders */
+
+  --border: #E2E8F0;
+
+  /* Buttons */
+
+  --btn-bg: #000000;
+  --btn-text: #FFFFFF;
+}
+
+@theme inline {
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+
+  --color-card: var(--card-bg);
+
+  --color-border: var(--border);
+
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+
+  --color-btn-bg: var(--btn-bg);
+  --color-btn-text: var(--btn-text);
+
+}
+
+body{
+   background:var(--background);
+   color:var(--text-primary);
+}
